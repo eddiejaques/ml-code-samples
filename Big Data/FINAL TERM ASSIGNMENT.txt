@@ -1,0 +1,29 @@
+FINAL TERM ASSIGNMENT
+More specifically, you are required to:
+1. Provide one functional KNIME workflow with the CNN adopted.
+
+(10 marks)
+
+2. Write a structured report documenting the process, which includes:
+a. Explore the data by making use of Visualisation tools.
+
+(15 marks)
+
+b. Justify the nodes and configurations used.
+c. Discuss why partitioning the data into train and test is important.
+
+(10 marks)
+d. Give some detail regarding the inner workings of the CNN architecture
+adopted.
+
+(10 marks)
+e. Visualise and analyse the results, provide a confusion matrix and other
+accuracy metrics that you deem fit.
+
+(15 marks)
+
+Deliverables
+1. The final KNIME workflow (*.knwf) – Upload this to google drive and paste the link in
+the report.
+
+2. The report (*.pdf).

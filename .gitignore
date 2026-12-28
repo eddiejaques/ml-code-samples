@@ -1,1 +1,4 @@
 handson-ml-custom/fraud/transactions.csv
+
+# Word documents
+*.docx

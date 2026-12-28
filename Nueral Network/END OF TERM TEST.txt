@@ -1,0 +1,67 @@
+END OF TERM TEST
+ 
+End-of-Term Assignment – Neural Networks (60%)
+
+You are free to choose any development environment of your likening as long as you stick to coding in Python. However, it is strongly suggested that Google Colab is used as was
+shown during the final lectures.
+
+Case Study: A Multiclass classification task with a Neural Network using Tensorflow.
+
+In this exercise, you will use a neural network to recognize ten handwritten digits, 0-9 (Fig. 1). This is a multiclass classification task where one of n choices is selected.
+Automated handwritten digit recognition is widely used today - from recognizing zip codes (postal codes) on mail envelopes to recognizing amounts written on bank
+checks.
+
+
+
+
+Figure 1: Sixty-four samples of the 20x20 grayscale images in the
+dataset
+
+
+The data, code snippets and libraries to use are provided at the following link:
+
+https://tinyurl.com/2ycwcd4h
+
+Download all the files and folders at this link to your local drive. The main script is named C2_W2_Assignment.ipynb. It is suggested that Google Colab is used and hence you can
+create a copy in your google drive and mount in the Colab environment as shown during the last lectures.
+
+
+Further Instructions:
+
+For this task you are free to use Tensorflow/Keras libraries.
+
+a. Discuss the NN architecture used and refer to the respective
+lines of code that implement it. [8
+marks]
+
+b. Discuss how you can extract the weights and biases of the NN
+and refer to the respective lines of code that can give these. [8 marks]
+
+c. Discuss how the model is compiled, the loss function selected,
+and the optimizer chosen and refer to the respective lines of code. [8 marks]
+
+d. Discuss convergence of your training process and refer to the
+respective lines of code. [8 marks]
+
+e. Discuss how you can use your model to predict (inference) with
+reference to the respective lines of code. [7
+marks]
+
+f. Discuss and estimate from your code the prediction
+accuracy. [7 marks]
+
+g. Discuss what techniques you could use to reduce
+overfitting. [7 marks]
+
+h. Provide commented code! [7 marks]
+
+
+Deliverables: 
+
+1. Provide a report (pdf) with your discussions, code snippets,
+graphs and results.
+
+2. Provide your final commented code as *.py and/or
+*.ipynb
+
+Select a way to answer the current assignment
